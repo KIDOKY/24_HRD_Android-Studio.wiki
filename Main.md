@@ -11,3 +11,5 @@
 런타임에 어떤 메서드가 호출될지 결정됨.
 8. < />: 태그인데 태그는 열면(열린 태그) 닫는다(닫힌 태그).
 9. xmlns(xml namespace): xmlns:<name> = <'url'>
+10. activity_main.xml 저장 위치는 res > layout 폴더
+11. MainActivity.java 저장 위치는 java > myapplication
