@@ -15,9 +15,11 @@
 11. MainActivity.java 저장 위치는 java > myapplication
 
 ## 안드로이드 스튜디오02
-1. Button: 이벤트 발생. 메세지 전송 또는 화면 전환 등 어떤 동작을 구현한다. -> 리스너 Listener라는 이름의 인터페이스를 제공. Button을 생성한 후에 onClickListener를 구현하고 각 이벤트 처리
-2. scaleType: 
-2. 함수/메서드: 
-3. 클래스/인터페이스: 
-4. 선언/정의/호출: 
-5. 변수:
+1. Button: 이벤트 발생. 메세지 전송 또는 화면 전환 등 어떤 동작을 구현한다. -> 리스너 Listener라는 이름의 인터페이스를 제공. Button을 생성한 후에 onClickListener를 구현하고 각 이벤트 처리 
+1. > button.setOnClickListener(new View.OnClickcListener(){}
+2. scaleType: "fitXY": 가로 세로 크기를 화면에 맞춘다.
+3. "centerCrop": 중앙에 맞추고 자른다.
+4. 함수/메서드: 
+5. 클래스/인터페이스: 
+6. 선언/정의/호출: 
+7. 변수:
