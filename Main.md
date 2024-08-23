@@ -23,3 +23,13 @@
 5. 클래스/인터페이스: 
 6. 선언/정의/호출: 
 7. 변수:
+
+## 안드로이드 스튜디오03
+1. new: 
+2. 자바에서 객체가 아닌 것은?
+3. 로그(log)클래스: Log.e/Log.w/Log.i/Log.d/
+4. 클래스를 구성하는 것들은? 멤버변수(필드), 멤버함수(메소드)
+5. static이라는 키워드가 붙으면?
+6. 콜백함수? 
+7. 4가지 상태: 실행(active), 일시정지(Pause), 정지(stop), 불실행(Inactive) 
+--> onCreate(), onStart(), onRestart, onResume(), onPause(), onStop(), onDestroy()
