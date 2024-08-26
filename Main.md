@@ -1,50 +1,50 @@
 # 안드로이드 스튜디오
 
 ## 안드로이드 스튜디오01
-1. 자바 개발도구설치 -JDK(JAVA SE)
-2. 안드로이드 SDK 설치(JAVA EE)
-3. 에뮬레이터 설치
-4. activity_main.xml: 앱의 레이아웃 즉 화면 구성을 담당하는 파일
-5. MainActivity.java: xml에 배치된 위젯들의 기능을 구현하는 파일
-6. 오버로딩: 같은 이름의 메서드를 여러 개 정의하되, 매개변수의 개수나 타입이 다름. 컴파일 타임에 결정됨.
-7. 오버라이딩: 부모 클래스의 메서드를 자식 클래스에서 재정의하되, 메서드 이름과 매개변수 목록이 같음. 
-런타임에 어떤 메서드가 호출될지 결정됨.
-8. < />: 태그인데 태그는 열면(열린 태그) 닫는다(닫힌 태그).
-9. xmlns(xml namespace): xmlns:<name> = <'url'>
-10. activity_main.xml 저장 위치는 res > layout 폴더
-11. MainActivity.java 저장 위치는 java > myapplication
+* 1. 자바 개발도구설치 -JDK(JAVA SE)
+* 2. 안드로이드 SDK 설치(JAVA EE)
+* 3. 에뮬레이터 설치
+* 4. activity_main.xml: 앱의 레이아웃 즉 화면 구성을 담당하는 파일
+* 5. MainActivity.java: xml에 배치된 위젯들의 기능을 구현하는 파일
+* 6. 오버로딩: 같은 이름의 메서드를 여러 개 정의하되, 매개변수의 개수나 타입이 다름. 컴파일 타임에 결정됨.
+* 7. 오버라이딩: 부모 클래스의 메서드를 자식 클래스에서 재정의하되, 메서드 이름과 매개변수 목록이 같음. 
+* 런타임에 어떤 메서드가 호출될지 결정됨.
+* 8. < />: 태그인데 태그는 열면(열린 태그) 닫는다(닫힌 태그).
+* 9. xmlns(xml namespace): xmlns:<name> = <'url'>
+* 10. activity_main.xml 저장 위치는 res > layout 폴더
+* 11. MainActivity.java 저장 위치는 java > myapplication
 
 ***
 
 ## 안드로이드 스튜디오02
-1. Button: 이벤트 발생. 메세지 전송 또는 화면 전환 등 어떤 동작을 구현한다. -> 리스너 Listener라는 이름의 인터페이스를 제공. Button을 생성한 후에 onClickListener를 구현하고 각 이벤트 처리 
+* 1. Button: 이벤트 발생. 메세지 전송 또는 화면 전환 등 어떤 동작을 구현한다. -> 리스너 Listener라는 이름의 인터페이스를 제공. Button을 생성한 후에 onClickListener를 구현하고 각 이벤트 처리 
 1. > button.setOnClickListener(new View.OnClickcListener(){}
-2. scaleType: "fitXY": 가로 세로 크기를 화면에 맞춘다.
-3. "centerCrop": 중앙에 맞추고 자른다.
-4. 함수/메서드: 
-5. 클래스/인터페이스: 
-6. 선언/정의/호출: 
-7. 변수:
+* 2. scaleType: "fitXY": 가로 세로 크기를 화면에 맞춘다.
+* 3. "centerCrop": 중앙에 맞추고 자른다.
+* 4. 함수/메서드: 
+* 5. 클래스/인터페이스: 
+* 6. 선언/정의/호출: 
+* 7. 변수:
 
 ***
 
 ## 안드로이드 스튜디오03
-1. new: 
-2. 자바에서 객체가 아닌 것은?
-3. 로그(log)클래스: Log.e/Log.w/Log.i/Log.d/
-4. 클래스를 구성하는 것들은? 멤버변수(필드), 멤버함수(메소드)
-5. static이라는 키워드가 붙으면?
-6. 콜백함수? 
-7. 4가지 상태: 실행(active), 일시정지(Pause), 정지(stop), 불실행(Inactive) 
---> onCreate(), onStart(), onRestart, onResume(), onPause(), onStop(), onDestroy()
+* 1. new: 
+* 2. 자바에서 객체가 아닌 것은?
+* 3. 로그(log)클래스: Log.e/Log.w/Log.i/Log.d/
+* 4. 클래스를 구성하는 것들은? 멤버변수(필드), 멤버함수(메소드)
+* 5. static이라는 키워드가 붙으면?
+* 6. 콜백함수? 
+* 7. 4가지 상태: 실행(active), 일시정지(Pause), 정지(stop), 불실행(Inactive) 
+* --> onCreate(), onStart(), onRestart, onResume(), onPause(), onStop(), onDestroy()
 
 ***
 
 ## 안드로이드 스튜디오04
-* 액티비티 전환:
-* Intent클래스:
+* 1. 액티비티 전환:
+* 2. Intent클래스:
 1. > // 인텐트 객체 생성
 2. > Intent intent = new Intent(FirstScreen.this, SecondScreen.class);
 3. > // 새로운 화면 생성요청
 4. > startActivity(intent);
-* 바로가기: Intent.FLAG_ACTIVITY_CLEAR_TOP
+* 3. 바로가기: Intent.FLAG_ACTIVITY_CLEAR_TOP
