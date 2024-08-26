@@ -14,6 +14,8 @@
 10. activity_main.xml 저장 위치는 res > layout 폴더
 11. MainActivity.java 저장 위치는 java > myapplication
 
+***
+
 ## 안드로이드 스튜디오02
 1. Button: 이벤트 발생. 메세지 전송 또는 화면 전환 등 어떤 동작을 구현한다. -> 리스너 Listener라는 이름의 인터페이스를 제공. Button을 생성한 후에 onClickListener를 구현하고 각 이벤트 처리 
 1. > button.setOnClickListener(new View.OnClickcListener(){}
@@ -24,6 +26,8 @@
 6. 선언/정의/호출: 
 7. 변수:
 
+***
+
 ## 안드로이드 스튜디오03
 1. new: 
 2. 자바에서 객체가 아닌 것은?
@@ -33,3 +37,14 @@
 6. 콜백함수? 
 7. 4가지 상태: 실행(active), 일시정지(Pause), 정지(stop), 불실행(Inactive) 
 --> onCreate(), onStart(), onRestart, onResume(), onPause(), onStop(), onDestroy()
+
+***
+
+## 안드로이드 스튜디오04
+* 액티비티 전환:
+* Intent클래스:
+1. > // 인텐트 객체 생성
+2. > Intent intent = new Intent(FirstScreen.this, SecondScreen.class);
+3. > // 새로운 화면 생성요청
+4. > startActivity(intent);
+* 바로가기: Intent.FLAG_ACTIVITY_CLEAR_TOP
