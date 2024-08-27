@@ -55,3 +55,8 @@ android.app.Application Class를 상속받아서 사용한다.
 1. > MyApplication myApplication = (MyApplication) getApplicationContext();
 1. > onCreate(); onLowMemory(); onConfigurationChanged()
 * 6. Getter, Setter: 
+
+***
+
+## 안드로이드 스튜디오05
+* 1. progressBar -> 불확정 모드: 정확한 수치나 범위를 계산 못하는 경우, 확정 모드: 진행 중인 상황을 정확히 수치로 표현되는 경우
