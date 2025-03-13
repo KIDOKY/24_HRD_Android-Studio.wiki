@@ -1,1 +1,1 @@
-Welcome to the 24_HRD_Android-Studio wiki!
+24년도 HRD<AI 온디바이스 개발자 과정> 안드로이드 스튜디오 수업 자료입니다.
